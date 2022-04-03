@@ -31,7 +31,7 @@
 `$ mkdir build; cd build; cmake ..`
 - build project:
 `$ make`
-## Known problems:
+## Known issues
 1. Can't find ffmpeg libraries:
     1. Make sure the installed version has a `lib/` directory and if not download the version with shared libraries.
     2. Try placing ffmpeg in C:\ffmpeg or set the path when running cmake `cmake -DFFMPEG_DIRECTORY=<path_to_ffmpeg> ..`
