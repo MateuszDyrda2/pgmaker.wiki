@@ -14,7 +14,7 @@
     - using cmd:
         1. open the terminal in the project directory
         2. create a new directory for the build files: `mkdir build` `cd build`
-        3. run CMake: `[path_to_cmake_dir]cmake ..`
+        3. run CMake: `<path_to_cmake>cmake ..`
         4. open the generated Visual Studio solution or build using: `cmake --build ..`
     - using Visual Studio:
         1. open Visual Studio in the project directory and it should detect the CMakeLists.txt file and initialize the project for you
@@ -30,5 +30,9 @@
 `$ mkdir build; cd build; cmake ..`
 - build project:
 `$ make`
+## Known problems:
+1. Can't find ffmpeg libraries:
+    1. Make sure the installed version has a `lib/` directory and if not download the version with shared libraries.
+    2. Try placing ffmpeg in C:\ffmpeg or set the path when running cmake `cmake -DFFMPEG_DIRECTORY=<path_to_ffmpeg> ..`
 
 
