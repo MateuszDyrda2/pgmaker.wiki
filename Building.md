@@ -3,7 +3,7 @@
 ## Building the project
 ## Windows
 - clone the project
-`git clone https://github.com/MateuszDyrda2/pgmaker.git`
+`git clone --recurse-submodules https://github.com/MateuszDyrda2/pgmaker.git`
 - make sure you have all the dependencies installed:
     - [CMake](https://cmake.org/download/) (>= 3.21) 
     - [Qt6](https://www.qt.io/download)
@@ -23,7 +23,7 @@
         1. in QtCreator choose open project and select the top CMakeLists.txt file available
 ## Linux:
 - clone the project:
-`git clone https://github.com/MateuszDyrda2/pgmaker.git`
+`git clone --resurse-submodules https://github.com/MateuszDyrda2/pgmaker.git`
 - get dependencies:
     1. ubuntu: `$ sudo apt-get install cmake libglm-dev ffmpeg libopenal-dev libboost-all-dev`
     2. arch: `$ sudo pacman -S cmake glm ffmpeg openal qt6-base boost`
