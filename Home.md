@@ -10,6 +10,7 @@
     - [glm](https://github.com/g-truc/glm) 
     - [FFmpeg](https://www.ffmpeg.org/download.html) - make sure to download the version containing the shared libraries
     - [OpenAL](https://www.openal.org/downloads/)
+    - [Boost](https://robots.uc3m.es/installation-guides/install-boost.html)
 - Run CMake for the project:
     - using cmd:
         1. open the terminal in the project directory
@@ -24,8 +25,8 @@
 - clone the project:
 `git clone https://github.com/MateuszDyrda2/pgmaker.git`
 - get dependencies:
-    1. ubuntu: `$ sudo apt-get install cmake libglm-dev ffmpeg libopenal-dev`
-    2. arch: `$ sudo pacman -S cmake glm ffmpeg openal qt6-base`
+    1. ubuntu: `$ sudo apt-get install cmake libglm-dev ffmpeg libopenal-dev libboost-all-dev`
+    2. arch: `$ sudo pacman -S cmake glm ffmpeg openal qt6-base boost`
 - run cmake for the project:
 `$ mkdir build; cd build; cmake ..`
 - build project:
