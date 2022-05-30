@@ -5,12 +5,9 @@
 - clone the project
 `git clone --recurse-submodules https://github.com/MateuszDyrda2/pgmaker.git`
 - make sure you have all the dependencies installed:
-    - [CMake](https://cmake.org/download/) (>= 3.21) 
-    - [Qt6](https://www.qt.io/download)
-    - [glm](https://github.com/g-truc/glm) 
+    - [CMake](https://cmake.org/download/) (>= 3.16) 
     - [FFmpeg](https://www.ffmpeg.org/download.html) - make sure to download the version containing the shared libraries
-    - [OpenAL](https://www.openal.org/downloads/)
-    - [Boost](https://robots.uc3m.es/installation-guides/install-boost.html)
+
 - Run CMake for the project:
     - using cmd:
         1. open the terminal in the project directory
@@ -25,8 +22,8 @@
 - clone the project:
 `git clone --resurse-submodules https://github.com/MateuszDyrda2/pgmaker.git`
 - get dependencies:
-    1. ubuntu: `$ sudo apt-get install cmake libglm-dev ffmpeg libopenal-dev libboost-all-dev`
-    2. arch: `$ sudo pacman -S cmake glm ffmpeg openal qt6-base boost`
+    1. ubuntu: `$ sudo apt-get install cmake ffmpeg`
+    2. arch: `$ sudo pacman -S cmake ffmpeg`
 - run cmake for the project:
 `$ mkdir build; cd build; cmake ..`
 - build project:
